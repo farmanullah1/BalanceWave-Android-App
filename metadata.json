@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "BalanceWave",
+  "description": "Offline-only mobile balance and FED tax calculator for Pakistan with Liquid Glass design and live carrier prefix detection.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

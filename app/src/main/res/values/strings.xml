@@ -1,3 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">BalanceWave</string>
+
+    <string name="mode_forward">Recharge → Balance</string>
+    <string name="mode_reverse">Balance → Recharge</string>
+    <string name="settings_cd">Open settings</string>
+
+    <string name="phone_label">Mobile number (optional)</string>
+    <string name="phone_placeholder">0300 1234567 or +92 300…</string>
+    <string name="phone_helper">Detects carrier tint live • Never saved</string>
+    <string name="phone_invalid_format">Enter 11 digits starting with 03 or +92 3XX</string>
+    <string name="carrier_unknown">Unknown network</string>
+    <string name="carrier_mnp_note">Prefix match • MNP numbers may differ</string>
+    <string name="paste_cd">Paste mobile number</string>
+    <string name="clear_cd">Clear input</string>
+
+    <string name="carrier_jazz">Jazz</string>
+    <string name="carrier_zong">Zong</string>
+    <string name="carrier_ufone">Ufone</string>
+    <string name="carrier_telenor">Telenor</string>
+    <string name="carrier_scom">SCOM</string>
+
+    <string name="amount_label_forward">Recharge amount</string>
+    <string name="amount_label_reverse">Desired balance</string>
+    <string name="amount_placeholder">0</string>
+    <string name="currency_prefix">Rs</string>
+    <string name="keypad_toggle_hide_cd">Hide keypad</string>
+    <string name="keypad_toggle_show_cd">Show keypad</string>
+    <string name="keypad_backspace_cd">Backspace</string>
+    <string name="keypad_clear_label">CLR</string>
+    <string name="keypad_paste_label">Paste</string>
+
+    <string name="error_empty">Enter an amount to calculate</string>
+    <string name="error_non_positive">Amount must be greater than Rs 0</string>
+    <string name="error_exceeds_max">Maximum supported amount is Rs 1,000,000</string>
+    <string name="error_too_many_decimals">Enter at most 2 decimal places</string>
+    <string name="error_malformed">Enter a valid numeric amount</string>
+
+    <string name="idle_prompt_title">Ready to calculate</string>
+    <string name="idle_prompt_body">Tap digits below to see your exact mobile balance after FED or the recharge needed.</string>
+    <string name="result_title_forward">Balance you receive</string>
+    <string name="result_title_reverse">Recharge required</string>
+    <string name="breakdown_input_forward">Recharge paid</string>
+    <string name="breakdown_input_reverse">Target balance</string>
+    <string name="breakdown_tax_label">FED deducted</string>
+    <string name="breakdown_net_forward">Net balance</string>
+    <string name="breakdown_net_reverse">Credited balance</string>
+    <string name="effective_rate_inclusive">FED %1$s%% — included in price</string>
+    <string name="effective_rate_subtractive">FED %1$s%% — deducted from load</string>
+    <string name="reverse_ceil_note">Rounded up to whole rupee</string>
+    <string name="reverse_exact_note">Rounded to 2 decimal places</string>
+    <string name="copy_button">Copy breakdown</string>
+    <string name="copied_toast">Copied</string>
+    <string name="copy_cd">Copy breakdown to clipboard</string>
+
+    <string name="copy_header_forward">BalanceWave — Recharge Breakdown</string>
+    <string name="copy_header_reverse">BalanceWave — Target Balance Breakdown</string>
+    <string name="copy_line_carrier">Network: %1$s</string>
+    <string name="copy_line_recharge">Recharge: %1$s</string>
+    <string name="copy_line_target">Target Balance: %1$s</string>
+    <string name="copy_line_tax">FED (%1$s%%): %2$s</string>
+    <string name="copy_line_balance">Net Balance: %1$s</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <string name="settings_section_tax">Tax &amp; Calculation</string>
+    <string name="tax_model_15_inclusive" formatted="false">15% Inclusive Divisor (Default)</string>
+    <string name="tax_model_15_inclusive_desc">Rs 100 recharge → Rs 86.96 balance</string>
+    <string name="tax_model_135_inclusive" formatted="false">13.5% Inclusive Divisor</string>
+    <string name="tax_model_135_inclusive_desc">Rs 100 recharge → Rs 88.11 balance</string>
+    <string name="tax_model_135_subtractive" formatted="false">13.5% Subtractive Deduction</string>
+    <string name="tax_model_135_subtractive_desc">Rs 100 recharge → Rs 86.50 balance</string>
+
+    <string name="settings_reverse_rounding_label">Reverse mode rounding</string>
+    <string name="rounding_whole_rupee">Round up to whole rupee</string>
+    <string name="rounding_whole_rupee_desc">Guarantees at least your target balance</string>
+    <string name="rounding_two_decimals_desc">Exact decimal rounding (HALF_UP)</string>
+
+    <string name="settings_section_about">About &amp; Disclaimer</string>
+    <string name="about_formula_title">Offline Precision</string>
+    <string name="about_formula_body">BalanceWave uses BigDecimal precision completely offline. No permissions are requested and phone numbers are never stored or logged.</string>
+    <string name="disclaimer_title">Not Affiliated With Any Carrier</string>
+    <string name="disclaimer_body">Not affiliated with Jazz, Zong, Ufone, Telenor, SCOM, or PTA. Carrier detection uses original prefix blocks and may differ for MNP-ported numbers.</string>
+
+    <string name="settings_section_diagnostics">Diagnostics</string>
+    <string name="settings_error_logs">Error Log &amp; Diagnostics</string>
+    <string name="settings_error_logs_desc_empty">No open issues • Offline capture</string>
+    <string name="settings_error_logs_desc_count">%1$d open • Offline capture</string>
+
+    <string name="error_log_title">Error Log</string>
+    <string name="error_log_subtitle">Stored locally offline • Cap 100 entries</string>
+    <string name="error_log_stat_total">Total</string>
+    <string name="error_log_stat_open">Open</string>
+    <string name="error_log_stat_critical">Critical</string>
+    <string name="error_log_search_placeholder">Search message, context, or trace…</string>
+    <string name="error_log_filter_all">All</string>
+    <string name="error_log_filter_severity">Severity</string>
+    <string name="error_log_filter_cause">Cause</string>
+    <string name="error_log_filter_status">Status</string>
+    <string name="error_log_empty_title">All waves clear</string>
+    <string name="error_log_empty_body">Crashes and non-fatal diagnostics are captured automatically offline with sensitive data redacted.</string>
+    <string name="error_log_filtered_empty">No log entries match your active filters.</string>
+    <string name="error_log_export_json">Share JSON</string>
+    <string name="error_log_export_txt">Share Text</string>
+    <string name="error_log_copy_all">Copy Report</string>
+    <string name="error_log_copy_entry">Copy</string>
+    <string name="error_log_share_entry">Share</string>
+    <string name="error_log_clear_all">Clear All</string>
+    <string name="error_log_clear_confirm_title">Clear all error logs?</string>
+    <string name="error_log_clear_confirm_body">This permanently deletes all locally saved diagnostic entries on this device.</string>
+    <string name="error_log_clear_confirm_action">Clear Logs</string>
+    <string name="error_log_cancel">Cancel</string>
+    <string name="error_log_copied">Diagnostic report copied</string>
+    <string name="error_log_share_chooser">Share sanitized error log</string>
+    <string name="error_log_export_failed">Unable to export log file</string>
+
+    <string name="error_log_field_timestamp">Timestamp</string>
+    <string name="error_log_field_app_version">App version</string>
+    <string name="error_log_field_device">Device</string>
+    <string name="error_log_field_os">OS version</string>
+    <string name="error_log_field_cause">Likely cause</string>
+    <string name="error_log_field_context">Context</string>
+    <string name="error_log_field_repro">Steps to reproduce</string>
+    <string name="error_log_field_trace">Stack trace</string>
+    <string name="error_log_no_repro">No user steps recorded prior to this event.</string>
+
+    <string name="severity_fatal">Fatal</string>
+    <string name="severity_error">Error</string>
+    <string name="severity_warning">Warning</string>
+    <string name="severity_info">Info</string>
+
+    <string name="cause_app">App</string>
+    <string name="cause_device">Device</string>
+    <string name="cause_network">Network</string>
+    <string name="cause_third_party">Third-Party</string>
+    <string name="cause_unknown">Unknown</string>
+
+    <string name="status_open">Open</string>
+    <string name="status_investigating">Investigating</string>
+    <string name="status_resolved">Resolved</string>
+
+    <string name="back_cd">Back</string>
+    <string name="error_log_expand_cd">Expand log details</string>
+    <string name="error_log_collapse_cd">Collapse log details</string>
 </resources>
